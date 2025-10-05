@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 29,
+    "period": "per month",
+    "info": "Perfect for beginners who want access to essential equipment.",
+    "features": [
+      "Access to gym floor and basic equipment",
+      "Locker room access",
+      "1 free personal training session",
+      "Open 6 days a week"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 49,
+    "period": "per month",
+    "info": "Ideal for regular gym-goers who want a little extra support.",
+    "features": [
+      "All Basic Plan features",
+      "Unlimited group classes",
+      "Sauna and steam room access",
+      "2 guest passes per month",
+      "Free diet consultation"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 79,
+    "period": "per month",
+    "info": "For fitness enthusiasts who want full access and VIP benefits.",
+    "features": [
+      "All Standard Plan features",
+      "Unlimited personal training sessions",
+      "Priority booking for classes",
+      "24/7 gym access",
+      "Free protein shake each visit"
+    ]
+  }
+]
