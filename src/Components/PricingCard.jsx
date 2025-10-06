@@ -2,14 +2,16 @@ import React from "react";
 
 const PricingCard = ({ pricing }) => {
   console.log(pricing);
+  
   return (
     <div className="card w-96 bg-base-100 shadow-sm">
       <div className="card-body">
         <span className="badge badge-xs badge-warning">Most Popular</span>
         <div className="flex justify-between">
-          <h2 className="text-3xl font-bold">Premium</h2>
-          <span className="text-xl">$29/mo</span>
+          <h2 className="text-3xl font-bold">{pricing.name}</h2>
+          <span className="text-xl">{pricing.price}$ <span className="text-[12px]">{pricing.period}</span></span>
         </div>
+          <p>{pricing.info}</p>
         <ul className="mt-6 flex flex-col gap-2 text-xs">
           <li>
             <svg
@@ -26,7 +28,7 @@ const PricingCard = ({ pricing }) => {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <span>High-resolution image generation</span>
+            <span>{pricing.features[0]}</span>
           </li>
           <li>
             <svg
@@ -43,7 +45,7 @@ const PricingCard = ({ pricing }) => {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <span>Customizable style templates</span>
+            <span>{pricing.features[1]}</span>
           </li>
           <li>
             <svg
@@ -60,7 +62,7 @@ const PricingCard = ({ pricing }) => {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <span>Batch processing capabilities</span>
+            <span>{pricing.features[2]}</span>
           </li>
           <li>
             <svg
@@ -77,7 +79,7 @@ const PricingCard = ({ pricing }) => {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <span>AI-driven image enhancements</span>
+            <span>{pricing.features[3]}</span>
           </li>
           <li className="opacity-50">
             <svg
@@ -94,7 +96,7 @@ const PricingCard = ({ pricing }) => {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <span className="line-through">Seamless cloud integration</span>
+            <span className="line-through">{pricing.features[4]}</span>
           </li>
           <li className="opacity-50">
             <svg
